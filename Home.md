@@ -1,11 +1,7 @@
 nodejs+mongodb+express
-
 1：安装nodejs
-
 2：安装依赖的包
-
     npm install 软件名
-
     npm install 软件名 -g 表示全局安装
 3：安装express
 4：安装mongodb
